@@ -2,6 +2,7 @@
 title: "Wavelength"
 date: 2026-12-15
 tags: ["animation", "3d","environment"]
+thumbnail: "shot14_0023.png"
 images:
   - src: "shot14_0023.png"
     description: "Scene from Wavelength"
