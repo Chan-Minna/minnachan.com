@@ -12,7 +12,7 @@ images:
     description: "Scene from Wavelength"
   - src: "shot18_0290.png"
     description: "Scene from Wavelength"
-  - src: "wavelength_film_compressed.mp4"
+  - src: "wavelength_film_compressed.webm"
     description: "Final Completed Film"
     type: "video"
 ---
